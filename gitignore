@@ -1,0 +1,207 @@
+# ============================================================
+#  .gitignore for lobe4-stair-climbing-robot
+#  ROS Noetic | Python | Gazebo | SolidWorks | Ubuntu
+# ============================================================
+
+
+# ------------------------------------------------------------
+# ROS / Catkin Build Artifacts
+# ------------------------------------------------------------
+build/
+devel/
+install/
+logs/
+.catkin_workspace
+.catkin_tools/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CTestTestfile.cmake
+*.cmake
+*.make
+
+# ROS log files
+~/.ros/log/
+log/
+*.roslaunch.log
+
+# ROS bag files (can be large — store separately)
+*.bag
+*.bag.active
+
+# ROS generated files
+*.pyc
+__pycache__/
+
+# Dynamic reconfigure generated headers
+devel/include/*/cfg/
+devel/lib/python*/dist-packages/*/cfg/
+
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+lib/
+lib64/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+
+# ------------------------------------------------------------
+# SolidWorks
+# ------------------------------------------------------------
+*.swp
+*.sldprt
+*.sldasm
+*.slddrw
+*.sldtmp
+*.sldrep
+*.xls
+*.bak
+*.sldlfp
+*.slddrt
+*.sldblk
+
+# SolidWorks simulation output (keep export.log if useful)
+# export.log  ← uncomment to ignore
+
+
+# ------------------------------------------------------------
+# Gazebo / Simulation
+# ------------------------------------------------------------
+# Gazebo model cache (auto-downloaded, no need to commit)
+~/.gazebo/models/
+.gazebo/
+
+# Gazebo world state saves
+*.world.bak
+
+# Simulation recording
+*.mp4
+*.avi
+*.mkv
+
+
+# ------------------------------------------------------------
+# RViz
+# ------------------------------------------------------------
+# Uncomment if you don't want to commit RViz config:
+# *.rviz
+
+
+# ------------------------------------------------------------
+# IDE & Editor Files
+# ------------------------------------------------------------
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+*.iml
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.project
+.cproject
+.settings/
+
+
+# ------------------------------------------------------------
+# OS / System Files
+# ------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.Trash-*
+.nfs*
+
+
+# ------------------------------------------------------------
+# Documentation Build Artifacts
+# ------------------------------------------------------------
+docs/_build/
+docs/build/
+site/
+*.pdf
+!docs/*.pdf
+
+
+# ------------------------------------------------------------
+# Secrets & Credentials
+# ------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+secrets.yaml
+credentials.yaml
+
+
+# ------------------------------------------------------------
+# Miscellaneous
+# ------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.patch
+*.diff
+.cache/
+tmp/
+temp/

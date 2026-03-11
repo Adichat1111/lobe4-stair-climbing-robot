@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="lobe4">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.00125481709661786 1.0797318445253E-18 0.0128251840059889"
+        rpy="0 0 0" />
+      <mass
+        value="0.95925714609216" />
+      <inertia
+        ixx="0.00189532844864902"
+        ixy="2.30689132599215E-19"
+        ixz="-3.06461191398515E-05"
+        iyy="0.00516131724542085"
+        iyz="5.54940016425526E-20"
+        izz="0.0069418254527781" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="rightlinkf">
+    <inertial>
+      <origin
+        xyz="-1.11022302462516E-16 0.00999999999999997 1.14491749414469E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.249757293541387" />
+      <inertia
+        ixx="0.000410540790213165"
+        ixy="4.24841782366032E-20"
+        ixz="1.62954596828817E-18"
+        iyy="0.000811715681918528"
+        iyz="-8.92734676097839E-22"
+        izz="0.000410540790213165" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/rightlinkf.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/rightlinkf.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rightjointf"
+    type="continuous">
+    <origin
+      xyz="0.107006489837109 -0.0975 0.0125"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rightlinkf" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="rightlinkr">
+    <inertial>
+      <origin
+        xyz="-1.38777878078145E-16 0.00999999999999998 -1.23165366794353E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.249757293541387" />
+      <inertia
+        ixx="0.000410540790213165"
+        ixy="4.73414344923033E-20"
+        ixz="-1.59616549220435E-18"
+        iyy="0.000811715681918528"
+        iyz="5.79688173277189E-21"
+        izz="0.000410540790213165" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/rightlinkr.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/rightlinkr.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rightjointr"
+    type="continuous">
+    <origin
+      xyz="-0.107006489837109 -0.0975 0.0125"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rightlinkr" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="leftlinkf">
+    <inertial>
+      <origin
+        xyz="-1.38777878078145E-16 -0.00999999999999998 -1.12757025938492E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.249757293541387" />
+      <inertia
+        ixx="0.000410540790213165"
+        ixy="4.48437626326992E-20"
+        ixz="-1.59696673947327E-18"
+        iyy="0.000811715681918528"
+        iyz="3.29548756041133E-21"
+        izz="0.000410540790213165" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/leftlinkf.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/leftlinkf.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="leftjointf"
+    type="continuous">
+    <origin
+      xyz="0.107006489837109 0.0975 0.0125"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="leftlinkf" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="leftlinkr">
+    <inertial>
+      <origin
+        xyz="-1.38777878078145E-16 -0.00999999999999997 -1.23165366794353E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.249757293541387" />
+      <inertia
+        ixx="0.000410540790213165"
+        ixy="4.6390176787867E-20"
+        ixz="-1.59285676975413E-18"
+        iyy="0.000811715681918528"
+        iyz="6.00367688590994E-21"
+        izz="0.000410540790213165" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/leftlinkr.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://lobe4/meshes/leftlinkr.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="leftjointr"
+    type="continuous">
+    <origin
+      xyz="-0.107006489837109 0.0975 0.0125"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="leftlinkr" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+</robot>
