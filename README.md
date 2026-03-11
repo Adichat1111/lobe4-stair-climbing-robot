@@ -565,6 +565,6 @@ autonomous-robot  mobile-robot  solidworks  skid-steer
 
 <div align="center">
 
-Made with ❤️ by Group 13 · THD Campus Cham
+THD Campus Cham
 
 </div>
